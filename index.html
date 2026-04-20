@@ -107,11 +107,11 @@
     /* Typography Hierarchy */
     h1 {
       font-family: 'Outfit', sans-serif;
-      font-size: clamp(2.5rem, 7vw, 4.5rem);
+      font-size: clamp(2rem, 5vw, 3.5rem);
       font-weight: 800;
       letter-spacing: -0.03em;
       line-height: 1.05;
-      margin-bottom: 25px;
+      margin-bottom: 20px;
       color: #FFFFFF;
       background: linear-gradient(135deg, #FFFFFF 0%, #00E5FF 100%);
       -webkit-background-clip: text;
@@ -120,11 +120,11 @@
 
     h2 {
       font-family: 'Outfit', sans-serif;
-      font-size: clamp(2rem, 6vw, 3.2rem);
+      font-size: clamp(1.6rem, 4vw, 2.5rem);
       font-weight: 700;
       letter-spacing: -0.02em;
       line-height: 1.2;
-      margin-bottom: 25px;
+      margin-bottom: 20px;
     }
 
     h3 {
@@ -169,11 +169,11 @@
       -webkit-backdrop-filter: blur(40px);
       border: 1px solid var(--glass-border);
       border-radius: 20px;
-      padding: 40px;
+      padding: 30px;
       box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5), inset 0 0 20px rgba(138, 43, 226, 0.1);
-      max-width: 650px;
+      max-width: 550px;
       width: 100%;
-      margin-top: 20px;
+      margin-top: 15px;
       position: relative;
       overflow: hidden;
     }
@@ -518,6 +518,11 @@
     }
 
     @media (max-width: 768px) {
+      section {
+        padding: 90px 5vw 40px;
+        align-items: flex-start;
+      }
+
       nav {
         top: 10px;
         padding: 12px 20px;
@@ -528,11 +533,12 @@
       }
 
       h1 {
-        font-size: 2.8rem;
+        font-size: 2.2rem;
       }
 
       .glass-box {
-        padding: 25px;
+        padding: 20px;
+        max-width: 100%;
       }
 
       .timeline-item {
@@ -744,6 +750,13 @@
           <div class="timeline-meta">hwhelp.me · 07/2025 - 09/2025 · Remote</div>
           <p>Led frontend redevelopment focused on high UI/UX standards. Collaborated with backend infrastructure for
             seamless dynamic data integration, delivering scalable architecture and accessible interfaces.</p>
+          <div class="browser-mockup" style="margin-top:15px;">
+            <div class="browser-header"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span></div>
+            <div class="browser-content">
+              <img src="./hwhelp_me_mockup.png" alt="Hwhelp.me Live Preview">
+              <a href="https://hwhelp.me/" target="_blank" class="btn-visit">Live View</a>
+            </div>
+          </div>
         </div>
 
         <div class="timeline-item">
@@ -751,6 +764,13 @@
           <div class="timeline-meta">hair-locks.com · Remote</div>
           <p>Engineered comprehensive production landing pages targeting performance and modern user experience
             protocols. Optimized rendering pipelines for cross-device responsiveness.</p>
+          <div class="browser-mockup" style="margin-top:15px;">
+            <div class="browser-header"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span></div>
+            <div class="browser-content">
+              <img src="./hair_locks_mockup.png" alt="Hair Locks Live Preview">
+              <a href="https://hair-locks.com/" target="_blank" class="btn-visit">Live View</a>
+            </div>
+          </div>
         </div>
 
         <div class="timeline-item">
@@ -758,6 +778,13 @@
           <div class="timeline-meta">Service Industries Limited · 07/2024 - 08/2024 · Onsite</div>
           <p>Conducted extensive QA testing across digital platforms. Handled network configurations, system
             diagnostics, and basic infrastructure deployment under senior IT mentorship.</p>
+          <div class="browser-mockup" style="margin-top:15px;">
+            <div class="browser-header"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span></div>
+            <div class="browser-content">
+              <img src="./service_mockup.png" alt="Service Industries Preview">
+              <a href="https://servisgroup.com/" target="_blank" class="btn-visit">Live View</a>
+            </div>
+          </div>
         </div>
       </div>
     </section>
